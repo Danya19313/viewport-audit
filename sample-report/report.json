@@ -1,0 +1,171 @@
+{
+  "version": "0.1.0",
+  "utc": "2026-12-31T16:04:33.737557+00:00",
+  "allow_external": false,
+  "results": [
+    {
+      "target": "healthy.html",
+      "viewport": "320x568",
+      "issues": [],
+      "blocked_requests": 0,
+      "screenshot": "page-01-320x568.png"
+    },
+    {
+      "target": "healthy.html",
+      "viewport": "390x844",
+      "issues": [],
+      "blocked_requests": 0,
+      "screenshot": "page-01-390x844.png"
+    },
+    {
+      "target": "healthy.html",
+      "viewport": "768x1024",
+      "issues": [],
+      "blocked_requests": 0,
+      "screenshot": "page-01-768x1024.png"
+    },
+    {
+      "target": "healthy.html",
+      "viewport": "1440x900",
+      "issues": [],
+      "blocked_requests": 0,
+      "screenshot": "page-01-1440x900.png"
+    },
+    {
+      "target": "issues.html",
+      "viewport": "320x568",
+      "issues": [
+        {
+          "code": "page-error",
+          "detail": "Uncaught JavaScript exception"
+        },
+        {
+          "code": "request-failed",
+          "detail": "image: missing.png"
+        },
+        {
+          "code": "horizontal-overflow",
+          "detail": "520 CSS px beyond viewport"
+        },
+        {
+          "code": "heading-count",
+          "detail": "2 H1 elements; review structure"
+        },
+        {
+          "code": "missing-alt",
+          "detail": "1 image(s) without alt attribute"
+        },
+        {
+          "code": "broken-image",
+          "detail": "1 image(s) completed without dimensions"
+        },
+        {
+          "code": "small-target",
+          "detail": "1 visible control(s) below 44×44 CSS px: button"
+        }
+      ],
+      "blocked_requests": 0,
+      "screenshot": "page-02-320x568.png"
+    },
+    {
+      "target": "issues.html",
+      "viewport": "390x844",
+      "issues": [
+        {
+          "code": "page-error",
+          "detail": "Uncaught JavaScript exception"
+        },
+        {
+          "code": "request-failed",
+          "detail": "image: missing.png"
+        },
+        {
+          "code": "horizontal-overflow",
+          "detail": "450 CSS px beyond viewport"
+        },
+        {
+          "code": "heading-count",
+          "detail": "2 H1 elements; review structure"
+        },
+        {
+          "code": "missing-alt",
+          "detail": "1 image(s) without alt attribute"
+        },
+        {
+          "code": "broken-image",
+          "detail": "1 image(s) completed without dimensions"
+        },
+        {
+          "code": "small-target",
+          "detail": "1 visible control(s) below 44×44 CSS px: button"
+        }
+      ],
+      "blocked_requests": 0,
+      "screenshot": "page-02-390x844.png"
+    },
+    {
+      "target": "issues.html",
+      "viewport": "768x1024",
+      "issues": [
+        {
+          "code": "page-error",
+          "detail": "Uncaught JavaScript exception"
+        },
+        {
+          "code": "request-failed",
+          "detail": "image: missing.png"
+        },
+        {
+          "code": "horizontal-overflow",
+          "detail": "72 CSS px beyond viewport"
+        },
+        {
+          "code": "heading-count",
+          "detail": "2 H1 elements; review structure"
+        },
+        {
+          "code": "missing-alt",
+          "detail": "1 image(s) without alt attribute"
+        },
+        {
+          "code": "broken-image",
+          "detail": "1 image(s) completed without dimensions"
+        },
+        {
+          "code": "small-target",
+          "detail": "1 visible control(s) below 44×44 CSS px: button"
+        }
+      ],
+      "blocked_requests": 0,
+      "screenshot": "page-02-768x1024.png"
+    },
+    {
+      "target": "issues.html",
+      "viewport": "1440x900",
+      "issues": [
+        {
+          "code": "page-error",
+          "detail": "Uncaught JavaScript exception"
+        },
+        {
+          "code": "request-failed",
+          "detail": "image: missing.png"
+        },
+        {
+          "code": "heading-count",
+          "detail": "2 H1 elements; review structure"
+        },
+        {
+          "code": "missing-alt",
+          "detail": "1 image(s) without alt attribute"
+        },
+        {
+          "code": "broken-image",
+          "detail": "1 image(s) completed without dimensions"
+        }
+      ],
+      "blocked_requests": 0,
+      "screenshot": "page-02-1440x900.png"
+    }
+  ]
+}
